@@ -1,9 +1,10 @@
 using System.Globalization;
 using System.Net.Mail;
+using EntityFramework_Session04.Data;
 using EntityFramework_Session04.Models;
 using Microsoft.EntityFrameworkCore;
 
-namespace EntityFramework_Session04;
+namespace EntityFramework_Session04.Operations;
 
 internal class BankManagement
 {

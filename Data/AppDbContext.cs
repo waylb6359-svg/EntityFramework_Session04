@@ -1,7 +1,8 @@
 using EntityFramework_Session04.Models;
+using EntityFramework_Session04.Configurations;
 using Microsoft.EntityFrameworkCore;
 
-namespace EntityFramework_Session04;
+namespace EntityFramework_Session04.Data;
 
 public class AppDbContext : DbContext
 {

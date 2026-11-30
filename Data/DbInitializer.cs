@@ -1,6 +1,6 @@
 using Microsoft.EntityFrameworkCore;
 
-namespace EntityFramework_Session04;
+namespace EntityFramework_Session04.Data;
 
 public class DbInitializer
 {
