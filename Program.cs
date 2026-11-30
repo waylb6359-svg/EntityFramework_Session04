@@ -5,7 +5,7 @@ namespace EntityFramework_Session04;
 
 internal class Program
 {
-    private static void Main()
+    private static void Main(string[] args)
     {
         BankManagement.Run();
     }
